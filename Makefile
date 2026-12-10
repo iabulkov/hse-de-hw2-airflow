@@ -25,7 +25,7 @@ check:         ## прочитать результат каждого слоя 
 	$(PSQL) < sql/read_layers.sql
 
 demo:          ## полный сценарий сдачи, результаты -> evidence/
-	./scripts/demo.sh
+	bash scripts/demo.sh
 
 data:          ## перегенерировать входные пакеты (результат детерминирован)
 	python3 sample_data/generate.py
