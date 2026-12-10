@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: orders
+    description: "Актуальное состояние заказов, гранулярность — один заказ."
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: source('ods_history', 'customers_scd2')
+              field: customer_id
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['new', 'paid', 'shipped', 'delivered', 'cancelled']
+      - name: amount
+        tests: [not_null]
+      - name: source_updated_at
+        tests: [not_null]
+  - name: customers_current
+    description: "Актуальные версии клиентов."
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]

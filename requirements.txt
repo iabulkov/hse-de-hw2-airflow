@@ -1,0 +1,3 @@
+# Зависимости Airflow-окружения (сверх базового образа apache/airflow).
+# Версии фиксируются официальным constraints-файлом Airflow — см. Dockerfile.
+apache-airflow-providers-postgres

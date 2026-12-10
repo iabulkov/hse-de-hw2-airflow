@@ -1,0 +1,10 @@
+customer_id,full_name,city,segment
+1,Customer 001,Madrid,retail
+2,Customer 002,Alicante,wholesale
+3,Customer 003,Granada,retail
+4,Customer 004,Sevilla,retail
+5,Customer 005,Bilbao,retail
+6,Customer 006,Malaga,retail
+7,Customer 007,Zaragoza,wholesale
+8,Customer 008,Murcia,retail
+9,Customer 009,Vigo,wholesale

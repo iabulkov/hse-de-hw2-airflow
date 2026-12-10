@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: stg
+    description: "Сырые пакеты, загруженные задачами Airflow (все поля text)."
+    schema: stg
+    tables:
+      - name: orders_raw
+      - name: customers_raw
+  - name: ods_history
+    description: "История клиентов SCD2; ведётся задачей Airflow apply_customers_scd2."
+    schema: ods
+    tables:
+      - name: customers_scd2

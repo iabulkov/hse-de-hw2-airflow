@@ -1,0 +1,228 @@
+/home/airflow/.local/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (6.0.0.post1)/charset_normalizer (3.4.5) doesn't match a supported version!
+  warnings.warn(
+/home/airflow/.local/lib/python3.11/site-packages/airflow/metrics/base_stats_logger.py:22 RemovedInAirflow3Warning: Timer and timing metrics publish in seconds were deprecated. It is enabled by default from Airflow 3 onwards. Enable timer_unit_consistency to publish all the timer and timing metrics in milliseconds.
+/home/airflow/.local/lib/python3.11/site-packages/airflow/triggers/base.py:27 RemovedInAirflow3Warning: Timer and timing metrics publish in seconds were deprecated. It is enabled by default from Airflow 3 onwards. Enable timer_unit_consistency to publish all the timer and timing metrics in milliseconds.
+[2026-12-10T17:27:08.635+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.schemas
+[2026-12-10T17:27:08.636+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.tables
+[2026-12-10T17:27:08.636+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.types
+[2026-12-10T17:27:08.637+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.constraints
+[2026-12-10T17:27:08.637+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.defaults
+[2026-12-10T17:27:08.637+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.comments
+[2026-12-10T17:27:08.740+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags
+[2026-12-10T17:27:08.803+0000] {dag.py:4435} INFO - dagrun id: hw2_orders_pipeline
+[2026-12-10T17:27:08.817+0000] {dag.py:4451} INFO - created dagrun <DagRun hw2_orders_pipeline @ 2026-12-10 17:27:08.739944+00:00: manual__2026-12-10T17:27:08.739944+00:00, state:running, queued_at: None. externally triggered: False>
+[2026-12-10T17:27:08.830+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=resolve_batch map_index=-1
+[2026-12-10T17:27:08.830+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.resolve_batch manual__2026-12-10T17:27:08.739944+00:00 [scheduled]>
+[2026-12-10 17:27:08,944] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='resolve_batch' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:08.944+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='resolve_batch' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:08.945+0000] {taskinstance.py:740} INFO - ::endgroup::
+batch_id=2026-11-04_bad, файлы: {'orders': '/opt/airflow/sample_data/batches/2026-11-04_bad/orders.csv', 'customers': '/opt/airflow/sample_data/batches/2026-11-04_bad/customers.csv'}
+[2026-12-10 17:27:08,947] {python.py:240} INFO - Done. Returned value was: 2026-11-04_bad
+[2026-12-10T17:27:08.947+0000] {python.py:240} INFO - Done. Returned value was: 2026-11-04_bad
+[2026-12-10T17:27:08.951+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:27:08.952+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=resolve_batch, run_id=manual__2026-12-10T17:27:08.739944+00:00, execution_date=20261210T172708, start_date=, end_date=20261210T172708
+[2026-12-10T17:27:08.955+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=resolve_batch map_index=-1
+[2026-12-10T17:27:08.964+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=create_schemas map_index=-1
+[2026-12-10T17:27:08.964+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.create_schemas manual__2026-12-10T17:27:08.739944+00:00 [scheduled]>
+[2026-12-10 17:27:08,971] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='create_schemas' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:08.971+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='create_schemas' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:08.971+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:27:08.975+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10 17:27:08,990] {python.py:240} INFO - Done. Returned value was: 2026-12-10 17:27:08.990089+00
+[2026-12-10T17:27:08.990+0000] {python.py:240} INFO - Done. Returned value was: 2026-12-10 17:27:08.990089+00
+[2026-12-10T17:27:08.994+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:27:08.994+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=create_schemas, run_id=manual__2026-12-10T17:27:08.739944+00:00, execution_date=20261210T172708, start_date=, end_date=20261210T172708
+[2026-12-10T17:27:08.998+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=create_schemas map_index=-1
+[2026-12-10T17:27:09.012+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=load_customers_to_stg map_index=-1
+[2026-12-10T17:27:09.013+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.load_customers_to_stg manual__2026-12-10T17:27:08.739944+00:00 [scheduled]>
+[2026-12-10 17:27:09,032] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='load_customers_to_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:09.032+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='load_customers_to_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:09.033+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:27:09.034+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10T17:27:09.046+0000] {steps.py:64} INFO - stg.customers_raw: batch_id=2026-11-04_bad, удалено прежних строк=0, загружено=9
+[2026-12-10 17:27:09,046] {python.py:240} INFO - Done. Returned value was: 9
+[2026-12-10T17:27:09.046+0000] {python.py:240} INFO - Done. Returned value was: 9
+[2026-12-10T17:27:09.051+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:27:09.051+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=load_customers_to_stg, run_id=manual__2026-12-10T17:27:08.739944+00:00, execution_date=20261210T172708, start_date=, end_date=20261210T172709
+[2026-12-10T17:27:09.055+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=load_customers_to_stg map_index=-1
+[2026-12-10T17:27:09.056+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=load_orders_to_stg map_index=-1
+[2026-12-10T17:27:09.056+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.load_orders_to_stg manual__2026-12-10T17:27:08.739944+00:00 [scheduled]>
+[2026-12-10 17:27:09,065] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='load_orders_to_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:09.065+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='load_orders_to_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:09.065+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:27:09.066+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10T17:27:09.074+0000] {steps.py:64} INFO - stg.orders_raw: batch_id=2026-11-04_bad, удалено прежних строк=0, загружено=8
+[2026-12-10 17:27:09,074] {python.py:240} INFO - Done. Returned value was: 8
+[2026-12-10T17:27:09.074+0000] {python.py:240} INFO - Done. Returned value was: 8
+[2026-12-10T17:27:09.077+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:27:09.077+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=load_orders_to_stg, run_id=manual__2026-12-10T17:27:08.739944+00:00, execution_date=20261210T172708, start_date=, end_date=20261210T172709
+[2026-12-10T17:27:09.080+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=load_orders_to_stg map_index=-1
+[2026-12-10T17:27:09.088+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=dq_check_stg map_index=-1
+[2026-12-10T17:27:09.088+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.dq_check_stg manual__2026-12-10T17:27:08.739944+00:00 [scheduled]>
+[2026-12-10 17:27:09,100] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='dq_check_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:09.100+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='dq_check_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:27:08.739944+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:27:08.739944+00:00'
+[2026-12-10T17:27:09.101+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:27:09.102+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10T17:27:09.117+0000] {dq.py:77} INFO - DQ orders.batch_not_empty                        violations=0    PASSED
+[2026-12-10T17:27:09.118+0000] {dq.py:77} INFO - DQ customers.batch_not_empty                     violations=0    PASSED
+[2026-12-10T17:27:09.120+0000] {dq.py:77} INFO - DQ orders.order_id.not_null_integer              violations=1    FAILED
+[2026-12-10T17:27:09.122+0000] {dq.py:77} INFO - DQ orders.order_id.unique_in_batch               violations=1    FAILED
+[2026-12-10T17:27:09.123+0000] {dq.py:77} INFO - DQ orders.customer_id.not_null_integer           violations=0    PASSED
+[2026-12-10T17:27:09.124+0000] {dq.py:77} INFO - DQ orders.amount.numeric_non_negative            violations=2    FAILED
+[2026-12-10T17:27:09.128+0000] {dq.py:77} INFO - DQ orders.status.accepted_values                 violations=1    FAILED
+[2026-12-10T17:27:09.130+0000] {dq.py:77} INFO - DQ orders.timestamps.format                      violations=0    PASSED
+[2026-12-10T17:27:09.131+0000] {dq.py:77} INFO - DQ orders.is_deleted.boolean                     violations=0    PASSED
+[2026-12-10T17:27:09.133+0000] {dq.py:77} INFO - DQ customers.customer_id.not_null_integer        violations=0    PASSED
+[2026-12-10T17:27:09.133+0000] {dq.py:77} INFO - DQ customers.customer_id.unique_in_batch         violations=0    PASSED
+[2026-12-10T17:27:09.136+0000] {dq.py:77} INFO - DQ customers.full_name.not_null                  violations=0    PASSED
+[2026-12-10T17:27:09.139+0000] {dq.py:77} INFO - DQ orders.customer_id.exists_in_customers        violations=1    FAILED
+[2026-12-10 17:27:09,140] {taskinstance.py:3337} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/opt/airflow/dags/hw2_orders_pipeline.py", line 93, in dq_check_stg
+    results = dq.run_stg_checks(conn, batch_id, get_current_context()["run_id"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/src/hw2_pipeline/dq.py", line 83, in run_stg_checks
+    raise DataQualityError(
+hw2_pipeline.dq.DataQualityError: Пакет 2026-11-04_bad не прошёл проверки качества (5 из 13): orders.order_id.not_null_integer=1; orders.order_id.unique_in_batch=1; orders.amount.numeric_non_negative=2; orders.status.accepted_values=1; orders.customer_id.exists_in_customers=1. ODS не изменён.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 425, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/decorators/base.py", line 266, in execute
+    return_value = super().execute(context)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 425, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/hw2_orders_pipeline.py", line 95, in dq_check_stg
+    raise AirflowFailException(str(exc)) from exc
+airflow.exceptions.AirflowFailException: Пакет 2026-11-04_bad не прошёл проверки качества (5 из 13): orders.order_id.not_null_integer=1; orders.order_id.unique_in_batch=1; orders.amount.numeric_non_negative=2; orders.status.accepted_values=1; orders.customer_id.exists_in_customers=1. ODS не изменён.
+[2026-12-10T17:27:09.140+0000] {taskinstance.py:3337} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/opt/airflow/dags/hw2_orders_pipeline.py", line 93, in dq_check_stg
+    results = dq.run_stg_checks(conn, batch_id, get_current_context()["run_id"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/src/hw2_pipeline/dq.py", line 83, in run_stg_checks
+    raise DataQualityError(
+hw2_pipeline.dq.DataQualityError: Пакет 2026-11-04_bad не прошёл проверки качества (5 из 13): orders.order_id.not_null_integer=1; orders.order_id.unique_in_batch=1; orders.amount.numeric_non_negative=2; orders.status.accepted_values=1; orders.customer_id.exists_in_customers=1. ODS не изменён.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 425, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/decorators/base.py", line 266, in execute
+    return_value = super().execute(context)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 425, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/hw2_orders_pipeline.py", line 95, in dq_check_stg
+    raise AirflowFailException(str(exc)) from exc
+airflow.exceptions.AirflowFailException: Пакет 2026-11-04_bad не прошёл проверки качества (5 из 13): orders.order_id.not_null_integer=1; orders.order_id.unique_in_batch=1; orders.amount.numeric_non_negative=2; orders.status.accepted_values=1; orders.customer_id.exists_in_customers=1. ODS не изменён.
+[2026-12-10T17:27:09.152+0000] {taskinstance.py:1242} INFO - Immediate failure requested. Marking task as FAILED. dag_id=hw2_orders_pipeline, task_id=dq_check_stg, run_id=manual__2026-12-10T17:27:08.739944+00:00, execution_date=20261210T172708, start_date=, end_date=20261210T172709
+[2026-12-10T17:27:09.177+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:27:09.178+0000] {dag.py:3090} ERROR - Task failed; ti=<TaskInstance: hw2_orders_pipeline.dq_check_stg manual__2026-12-10T17:27:08.739944+00:00 [failed]>
+Traceback (most recent call last):
+  File "/opt/airflow/dags/hw2_orders_pipeline.py", line 93, in dq_check_stg
+    results = dq.run_stg_checks(conn, batch_id, get_current_context()["run_id"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/src/hw2_pipeline/dq.py", line 83, in run_stg_checks
+    raise DataQualityError(
+hw2_pipeline.dq.DataQualityError: Пакет 2026-11-04_bad не прошёл проверки качества (5 из 13): orders.order_id.not_null_integer=1; orders.order_id.unique_in_batch=1; orders.amount.numeric_non_negative=2; orders.status.accepted_values=1; orders.customer_id.exists_in_customers=1. ODS не изменён.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dag.py", line 3083, in test
+    _run_task(
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/dag.py", line 4400, in _run_task
+    ti._run_raw_task(session=session, raise_on_defer=inline_trigger, mark_success=mark_success)
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/session.py", line 94, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3030, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 282, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 3209, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 776, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 742, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 425, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/decorators/base.py", line 266, in execute
+    return_value = super().execute(context)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 425, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 238, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 256, in execute_callable
+    return runner.run(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/hw2_orders_pipeline.py", line 95, in dq_check_stg
+    raise AirflowFailException(str(exc)) from exc
+airflow.exceptions.AirflowFailException: Пакет 2026-11-04_bad не прошёл проверки качества (5 из 13): orders.order_id.not_null_integer=1; orders.order_id.unique_in_batch=1; orders.amount.numeric_non_negative=2; orders.status.accepted_values=1; orders.customer_id.exists_in_customers=1. ODS не изменён.
+[2026-12-10T17:27:09.196+0000] {dag.py:3061} WARNING - No tasks to run. unrunnable tasks: {<TaskInstance: hw2_orders_pipeline.apply_customers_scd2 manual__2026-12-10T17:27:08.739944+00:00 [None]>, <TaskInstance: hw2_orders_pipeline.log_run manual__2026-12-10T17:27:08.739944+00:00 [None]>, <TaskInstance: hw2_orders_pipeline.dbt_test manual__2026-12-10T17:27:08.739944+00:00 [None]>}
+[2026-12-10T17:27:10.232+0000] {dagrun.py:823} ERROR - Marking run <DagRun hw2_orders_pipeline @ 2026-12-10 17:27:08.739944+00:00: manual__2026-12-10T17:27:08.739944+00:00, state:running, queued_at: None. externally triggered: False> failed
+[2026-12-10T17:27:10.233+0000] {dagrun.py:905} INFO - DagRun Finished: dag_id=hw2_orders_pipeline, execution_date=2026-12-10 17:27:08.739944+00:00, run_id=manual__2026-12-10T17:27:08.739944+00:00, run_start_date=2026-12-10 17:27:08.739944+00:00, run_end_date=2026-12-10 17:27:10.233252+00:00, run_duration=1.493308, state=failed, external_trigger=False, run_type=manual, data_interval_start=2026-12-10 17:27:08.739944+00:00, data_interval_end=2026-12-10 17:27:08.739944+00:00, dag_hash=None
+DagRun failed

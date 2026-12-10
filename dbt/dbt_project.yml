@@ -1,0 +1,20 @@
+name: hw2
+version: "1.0.0"
+config-version: 2
+profile: hw2
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+clean-targets: ["target", "dbt_packages", "logs"]
+
+models:
+  hw2:
+    staging:
+      +schema: stg
+      +materialized: view          # типизация без копирования: STG хранит сырые данные один раз
+    ods:
+      +schema: ods
+
+flags:
+  send_anonymous_usage_stats: false

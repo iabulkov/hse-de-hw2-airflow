@@ -1,0 +1,7 @@
+version: 2
+
+models:
+  - name: v_orders_typed
+    description: "Типизированные заказы всех пакетов (представление над stg.orders_raw)."
+  - name: v_customers_typed
+    description: "Типизированные срезы клиентов всех пакетов (представление над stg.customers_raw)."

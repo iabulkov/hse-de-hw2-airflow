@@ -1,0 +1,263 @@
+/home/airflow/.local/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (6.0.0.post1)/charset_normalizer (3.4.5) doesn't match a supported version!
+  warnings.warn(
+/home/airflow/.local/lib/python3.11/site-packages/airflow/metrics/base_stats_logger.py:22 RemovedInAirflow3Warning: Timer and timing metrics publish in seconds were deprecated. It is enabled by default from Airflow 3 onwards. Enable timer_unit_consistency to publish all the timer and timing metrics in milliseconds.
+/home/airflow/.local/lib/python3.11/site-packages/airflow/triggers/base.py:27 RemovedInAirflow3Warning: Timer and timing metrics publish in seconds were deprecated. It is enabled by default from Airflow 3 onwards. Enable timer_unit_consistency to publish all the timer and timing metrics in milliseconds.
+[2026-12-10T17:26:47.674+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.schemas
+[2026-12-10T17:26:47.675+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.tables
+[2026-12-10T17:26:47.675+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.types
+[2026-12-10T17:26:47.675+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.constraints
+[2026-12-10T17:26:47.675+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.defaults
+[2026-12-10T17:26:47.675+0000] {plugins.py:37} INFO - setup plugin alembic.autogenerate.comments
+[2026-12-10T17:26:47.789+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags
+[2026-12-10T17:26:47.825+0000] {dag.py:4435} INFO - dagrun id: hw2_orders_pipeline
+[2026-12-10T17:26:47.833+0000] {dag.py:4451} INFO - created dagrun <DagRun hw2_orders_pipeline @ 2026-12-10 17:26:47.788942+00:00: manual__2026-12-10T17:26:47.788942+00:00, state:running, queued_at: None. externally triggered: False>
+[2026-12-10T17:26:47.843+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=resolve_batch map_index=-1
+[2026-12-10T17:26:47.843+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.resolve_batch manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:47,963] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='resolve_batch' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:47.963+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='resolve_batch' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:47.965+0000] {taskinstance.py:740} INFO - ::endgroup::
+batch_id=2026-11-03, файлы: {'orders': '/opt/airflow/sample_data/batches/2026-11-03/orders.csv', 'customers': '/opt/airflow/sample_data/batches/2026-11-03/customers.csv'}
+[2026-12-10 17:26:47,967] {python.py:240} INFO - Done. Returned value was: 2026-11-03
+[2026-12-10T17:26:47.967+0000] {python.py:240} INFO - Done. Returned value was: 2026-11-03
+[2026-12-10T17:26:47.972+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:47.973+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=resolve_batch, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=, end_date=20261210T172647
+[2026-12-10T17:26:47.977+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=resolve_batch map_index=-1
+[2026-12-10T17:26:47.988+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=create_schemas map_index=-1
+[2026-12-10T17:26:47.988+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.create_schemas manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:48,000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='create_schemas' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.000+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='create_schemas' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.001+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:26:48.005+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10 17:26:48,020] {python.py:240} INFO - Done. Returned value was: 2026-12-10 17:26:48.020313+00
+[2026-12-10T17:26:48.020+0000] {python.py:240} INFO - Done. Returned value was: 2026-12-10 17:26:48.020313+00
+[2026-12-10T17:26:48.025+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:48.025+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=create_schemas, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=, end_date=20261210T172648
+[2026-12-10T17:26:48.029+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=create_schemas map_index=-1
+[2026-12-10T17:26:48.045+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=load_customers_to_stg map_index=-1
+[2026-12-10T17:26:48.045+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.load_customers_to_stg manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:48,066] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='load_customers_to_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.066+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='load_customers_to_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.066+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:26:48.068+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10T17:26:48.084+0000] {steps.py:64} INFO - stg.customers_raw: batch_id=2026-11-03, удалено прежних строк=0, загружено=9
+[2026-12-10 17:26:48,084] {python.py:240} INFO - Done. Returned value was: 9
+[2026-12-10T17:26:48.084+0000] {python.py:240} INFO - Done. Returned value was: 9
+[2026-12-10T17:26:48.090+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:48.090+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=load_customers_to_stg, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=, end_date=20261210T172648
+[2026-12-10T17:26:48.094+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=load_customers_to_stg map_index=-1
+[2026-12-10T17:26:48.094+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=load_orders_to_stg map_index=-1
+[2026-12-10T17:26:48.094+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.load_orders_to_stg manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:48,112] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='load_orders_to_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.112+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='load_orders_to_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.112+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:26:48.113+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10T17:26:48.126+0000] {steps.py:64} INFO - stg.orders_raw: batch_id=2026-11-03, удалено прежних строк=0, загружено=6
+[2026-12-10 17:26:48,128] {python.py:240} INFO - Done. Returned value was: 6
+[2026-12-10T17:26:48.128+0000] {python.py:240} INFO - Done. Returned value was: 6
+[2026-12-10T17:26:48.150+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:48.151+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=load_orders_to_stg, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=, end_date=20261210T172648
+[2026-12-10T17:26:48.185+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=load_orders_to_stg map_index=-1
+[2026-12-10T17:26:48.268+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=dq_check_stg map_index=-1
+[2026-12-10T17:26:48.269+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.dq_check_stg manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:48,327] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='dq_check_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.327+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='dq_check_stg' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.329+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:26:48.337+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10T17:26:48.347+0000] {dq.py:77} INFO - DQ orders.batch_not_empty                        violations=0    PASSED
+[2026-12-10T17:26:48.351+0000] {dq.py:77} INFO - DQ customers.batch_not_empty                     violations=0    PASSED
+[2026-12-10T17:26:48.353+0000] {dq.py:77} INFO - DQ orders.order_id.not_null_integer              violations=0    PASSED
+[2026-12-10T17:26:48.356+0000] {dq.py:77} INFO - DQ orders.order_id.unique_in_batch               violations=0    PASSED
+[2026-12-10T17:26:48.357+0000] {dq.py:77} INFO - DQ orders.customer_id.not_null_integer           violations=0    PASSED
+[2026-12-10T17:26:48.358+0000] {dq.py:77} INFO - DQ orders.amount.numeric_non_negative            violations=0    PASSED
+[2026-12-10T17:26:48.359+0000] {dq.py:77} INFO - DQ orders.status.accepted_values                 violations=0    PASSED
+[2026-12-10T17:26:48.360+0000] {dq.py:77} INFO - DQ orders.timestamps.format                      violations=0    PASSED
+[2026-12-10T17:26:48.361+0000] {dq.py:77} INFO - DQ orders.is_deleted.boolean                     violations=0    PASSED
+[2026-12-10T17:26:48.362+0000] {dq.py:77} INFO - DQ customers.customer_id.not_null_integer        violations=0    PASSED
+[2026-12-10T17:26:48.364+0000] {dq.py:77} INFO - DQ customers.customer_id.unique_in_batch         violations=0    PASSED
+[2026-12-10T17:26:48.365+0000] {dq.py:77} INFO - DQ customers.full_name.not_null                  violations=0    PASSED
+[2026-12-10T17:26:48.367+0000] {dq.py:77} INFO - DQ orders.customer_id.exists_in_customers        violations=0    PASSED
+[2026-12-10 17:26:48,368] {python.py:240} INFO - Done. Returned value was: 13
+[2026-12-10T17:26:48.368+0000] {python.py:240} INFO - Done. Returned value was: 13
+[2026-12-10T17:26:48.380+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:48.380+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=dq_check_stg, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=, end_date=20261210T172648
+[2026-12-10T17:26:48.386+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=dq_check_stg map_index=-1
+[2026-12-10T17:26:48.396+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=dbt_run map_index=-1
+[2026-12-10T17:26:48.396+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.dbt_run manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:48,419] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='dbt_run' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.419+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='dbt_run' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:48.419+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10 17:26:48,420] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-12-10T17:26:48.420+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-12-10 17:26:48,421] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt_venv/bin/dbt run --profiles-dir /opt/airflow/dbt --target-path /tmp/dbt_target --log-path /tmp/dbt_logs --vars \'{"batch_id": "2026-11-03"}\'']
+[2026-12-10T17:26:48.421+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt_venv/bin/dbt run --profiles-dir /opt/airflow/dbt --target-path /tmp/dbt_target --log-path /tmp/dbt_logs --vars \'{"batch_id": "2026-11-03"}\'']
+[2026-12-10 17:26:48,432] {subprocess.py:99} INFO - Output:
+[2026-12-10T17:26:48.432+0000] {subprocess.py:99} INFO - Output:
+[2026-12-10 17:26:49,819] {subprocess.py:106} INFO - [0m17:26:49  Running with dbt=1.8.9
+[2026-12-10T17:26:49.819+0000] {subprocess.py:106} INFO - [0m17:26:49  Running with dbt=1.8.9
+[2026-12-10 17:26:49,972] {subprocess.py:106} INFO - [0m17:26:49  Registered adapter: postgres=1.8.2
+[2026-12-10T17:26:49.972+0000] {subprocess.py:106} INFO - [0m17:26:49  Registered adapter: postgres=1.8.2
+[2026-12-10 17:26:50,085] {subprocess.py:106} INFO - [0m17:26:50  Unable to do partial parsing because config vars, config profile, or config target have changed
+[2026-12-10T17:26:50.085+0000] {subprocess.py:106} INFO - [0m17:26:50  Unable to do partial parsing because config vars, config profile, or config target have changed
+[2026-12-10 17:26:50,646] {subprocess.py:106} INFO - [0m17:26:50  [[33mWARNING[0m]: Deprecated functionality
+[2026-12-10T17:26:50.646+0000] {subprocess.py:106} INFO - [0m17:26:50  [[33mWARNING[0m]: Deprecated functionality
+[2026-12-10 17:26:50,647] {subprocess.py:106} INFO - The `tests` config has been renamed to `data_tests`. Please see
+[2026-12-10T17:26:50.647+0000] {subprocess.py:106} INFO - The `tests` config has been renamed to `data_tests`. Please see
+[2026-12-10 17:26:50,647] {subprocess.py:106} INFO - https://docs.getdbt.com/docs/build/data-tests#new-data_tests-syntax for more
+[2026-12-10T17:26:50.647+0000] {subprocess.py:106} INFO - https://docs.getdbt.com/docs/build/data-tests#new-data_tests-syntax for more
+[2026-12-10 17:26:50,647] {subprocess.py:106} INFO - information.
+[2026-12-10T17:26:50.647+0000] {subprocess.py:106} INFO - information.
+[2026-12-10 17:26:50,927] {subprocess.py:106} INFO - [0m17:26:50  Found 4 models, 12 data tests, 3 sources, 434 macros
+[2026-12-10T17:26:50.927+0000] {subprocess.py:106} INFO - [0m17:26:50  Found 4 models, 12 data tests, 3 sources, 434 macros
+[2026-12-10 17:26:50,929] {subprocess.py:106} INFO - [0m17:26:50
+[2026-12-10T17:26:50.929+0000] {subprocess.py:106} INFO - [0m17:26:50
+[2026-12-10 17:26:51,024] {subprocess.py:106} INFO - [0m17:26:51  Concurrency: 2 threads (target='dwh')
+[2026-12-10T17:26:51.024+0000] {subprocess.py:106} INFO - [0m17:26:51  Concurrency: 2 threads (target='dwh')
+[2026-12-10 17:26:51,024] {subprocess.py:106} INFO - [0m17:26:51
+[2026-12-10T17:26:51.024+0000] {subprocess.py:106} INFO - [0m17:26:51
+[2026-12-10 17:26:51,031] {subprocess.py:106} INFO - [0m17:26:51  1 of 4 START sql view model ods.customers_current .............................. [RUN]
+[2026-12-10T17:26:51.031+0000] {subprocess.py:106} INFO - [0m17:26:51  1 of 4 START sql view model ods.customers_current .............................. [RUN]
+[2026-12-10 17:26:51,031] {subprocess.py:106} INFO - [0m17:26:51  2 of 4 START sql view model stg.v_customers_typed .............................. [RUN]
+[2026-12-10T17:26:51.031+0000] {subprocess.py:106} INFO - [0m17:26:51  2 of 4 START sql view model stg.v_customers_typed .............................. [RUN]
+[2026-12-10 17:26:51,116] {subprocess.py:106} INFO - [0m17:26:51  1 of 4 OK created sql view model ods.customers_current ......................... [[32mCREATE VIEW[0m in 0.08s]
+[2026-12-10T17:26:51.116+0000] {subprocess.py:106} INFO - [0m17:26:51  1 of 4 OK created sql view model ods.customers_current ......................... [[32mCREATE VIEW[0m in 0.08s]
+[2026-12-10 17:26:51,116] {subprocess.py:106} INFO - [0m17:26:51  2 of 4 OK created sql view model stg.v_customers_typed ......................... [[32mCREATE VIEW[0m in 0.08s]
+[2026-12-10T17:26:51.116+0000] {subprocess.py:106} INFO - [0m17:26:51  2 of 4 OK created sql view model stg.v_customers_typed ......................... [[32mCREATE VIEW[0m in 0.08s]
+[2026-12-10 17:26:51,118] {subprocess.py:106} INFO - [0m17:26:51  3 of 4 START sql view model stg.v_orders_typed ................................. [RUN]
+[2026-12-10T17:26:51.118+0000] {subprocess.py:106} INFO - [0m17:26:51  3 of 4 START sql view model stg.v_orders_typed ................................. [RUN]
+[2026-12-10 17:26:51,155] {subprocess.py:106} INFO - [0m17:26:51  3 of 4 OK created sql view model stg.v_orders_typed ............................ [[32mCREATE VIEW[0m in 0.04s]
+[2026-12-10T17:26:51.155+0000] {subprocess.py:106} INFO - [0m17:26:51  3 of 4 OK created sql view model stg.v_orders_typed ............................ [[32mCREATE VIEW[0m in 0.04s]
+[2026-12-10 17:26:51,158] {subprocess.py:106} INFO - [0m17:26:51  4 of 4 START sql incremental model ods.orders .................................. [RUN]
+[2026-12-10T17:26:51.158+0000] {subprocess.py:106} INFO - [0m17:26:51  4 of 4 START sql incremental model ods.orders .................................. [RUN]
+[2026-12-10 17:26:51,266] {subprocess.py:106} INFO - [0m17:26:51  4 of 4 OK created sql incremental model ods.orders ............................. [[32mINSERT 0 6[0m in 0.11s]
+[2026-12-10T17:26:51.266+0000] {subprocess.py:106} INFO - [0m17:26:51  4 of 4 OK created sql incremental model ods.orders ............................. [[32mINSERT 0 6[0m in 0.11s]
+[2026-12-10 17:26:51,284] {subprocess.py:106} INFO - [0m17:26:51
+[2026-12-10T17:26:51.284+0000] {subprocess.py:106} INFO - [0m17:26:51
+[2026-12-10 17:26:51,284] {subprocess.py:106} INFO - [0m17:26:51  Finished running 3 view models, 1 incremental model in 0 hours 0 minutes and 0.35 seconds (0.35s).
+[2026-12-10T17:26:51.284+0000] {subprocess.py:106} INFO - [0m17:26:51  Finished running 3 view models, 1 incremental model in 0 hours 0 minutes and 0.35 seconds (0.35s).
+[2026-12-10 17:26:51,311] {subprocess.py:106} INFO - [0m17:26:51
+[2026-12-10T17:26:51.311+0000] {subprocess.py:106} INFO - [0m17:26:51
+[2026-12-10 17:26:51,311] {subprocess.py:106} INFO - [0m17:26:51  [32mCompleted successfully[0m
+[2026-12-10T17:26:51.311+0000] {subprocess.py:106} INFO - [0m17:26:51  [32mCompleted successfully[0m
+[2026-12-10 17:26:51,312] {subprocess.py:106} INFO - [0m17:26:51
+[2026-12-10T17:26:51.312+0000] {subprocess.py:106} INFO - [0m17:26:51
+[2026-12-10 17:26:51,313] {subprocess.py:106} INFO - [0m17:26:51  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 TOTAL=4
+[2026-12-10T17:26:51.313+0000] {subprocess.py:106} INFO - [0m17:26:51  Done. PASS=4 WARN=0 ERROR=0 SKIP=0 TOTAL=4
+[2026-12-10 17:26:51,585] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-12-10T17:26:51.585+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-12-10T17:26:51.624+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:51.624+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=dbt_run, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=20261210T172649, end_date=20261210T172651
+[2026-12-10T17:26:51.635+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=dbt_run map_index=-1
+[2026-12-10T17:26:51.645+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=apply_customers_scd2 map_index=-1
+[2026-12-10T17:26:51.645+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.apply_customers_scd2 manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:51,658] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='apply_customers_scd2' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:51.658+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='apply_customers_scd2' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:51.658+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:26:51.667+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10T17:26:51.680+0000] {steps.py:91} INFO - SCD2: batch_id=2026-11-03, закрыто версий=1, открыто версий=2
+[2026-12-10 17:26:51,680] {python.py:240} INFO - Done. Returned value was: {'action': 'applied', 'closed': 1, 'opened': 2}
+[2026-12-10T17:26:51.680+0000] {python.py:240} INFO - Done. Returned value was: {'action': 'applied', 'closed': 1, 'opened': 2}
+[2026-12-10T17:26:51.687+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:51.688+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=apply_customers_scd2, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=, end_date=20261210T172651
+[2026-12-10T17:26:51.691+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=apply_customers_scd2 map_index=-1
+[2026-12-10T17:26:51.697+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=dbt_test map_index=-1
+[2026-12-10T17:26:51.697+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.dbt_test manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:51,707] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='dbt_test' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:51.707+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='dbt_test' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:51.707+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10 17:26:51,708] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-12-10T17:26:51.708+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-12-10 17:26:51,709] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt_venv/bin/dbt test --profiles-dir /opt/airflow/dbt --target-path /tmp/dbt_target --log-path /tmp/dbt_logs --vars \'{"batch_id": "2026-11-03"}\'']
+[2026-12-10T17:26:51.709+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow/dbt && /opt/dbt_venv/bin/dbt test --profiles-dir /opt/airflow/dbt --target-path /tmp/dbt_target --log-path /tmp/dbt_logs --vars \'{"batch_id": "2026-11-03"}\'']
+[2026-12-10 17:26:51,723] {subprocess.py:99} INFO - Output:
+[2026-12-10T17:26:51.723+0000] {subprocess.py:99} INFO - Output:
+[2026-12-10 17:26:53,556] {subprocess.py:106} INFO - [0m17:26:53  Running with dbt=1.8.9
+[2026-12-10T17:26:53.556+0000] {subprocess.py:106} INFO - [0m17:26:53  Running with dbt=1.8.9
+[2026-12-10 17:26:53,700] {subprocess.py:106} INFO - [0m17:26:53  Registered adapter: postgres=1.8.2
+[2026-12-10T17:26:53.700+0000] {subprocess.py:106} INFO - [0m17:26:53  Registered adapter: postgres=1.8.2
+[2026-12-10 17:26:53,945] {subprocess.py:106} INFO - [0m17:26:53  Found 4 models, 12 data tests, 3 sources, 434 macros
+[2026-12-10T17:26:53.945+0000] {subprocess.py:106} INFO - [0m17:26:53  Found 4 models, 12 data tests, 3 sources, 434 macros
+[2026-12-10 17:26:53,948] {subprocess.py:106} INFO - [0m17:26:53
+[2026-12-10T17:26:53.948+0000] {subprocess.py:106} INFO - [0m17:26:53
+[2026-12-10 17:26:54,033] {subprocess.py:106} INFO - [0m17:26:54  Concurrency: 2 threads (target='dwh')
+[2026-12-10T17:26:54.033+0000] {subprocess.py:106} INFO - [0m17:26:54  Concurrency: 2 threads (target='dwh')
+[2026-12-10 17:26:54,033] {subprocess.py:106} INFO - [0m17:26:54
+[2026-12-10T17:26:54.033+0000] {subprocess.py:106} INFO - [0m17:26:54
+[2026-12-10 17:26:54,041] {subprocess.py:106} INFO - [0m17:26:54  1 of 12 START test accepted_values_orders_status__new__paid__shipped__delivered__cancelled  [RUN]
+[2026-12-10T17:26:54.041+0000] {subprocess.py:106} INFO - [0m17:26:54  1 of 12 START test accepted_values_orders_status__new__paid__shipped__delivered__cancelled  [RUN]
+[2026-12-10 17:26:54,049] {subprocess.py:106} INFO - [0m17:26:54  2 of 12 START test not_null_customers_current_customer_id ...................... [RUN]
+[2026-12-10T17:26:54.049+0000] {subprocess.py:106} INFO - [0m17:26:54  2 of 12 START test not_null_customers_current_customer_id ...................... [RUN]
+[2026-12-10 17:26:54,106] {subprocess.py:106} INFO - [0m17:26:54  2 of 12 PASS not_null_customers_current_customer_id ............................ [[32mPASS[0m in 0.06s]
+[2026-12-10T17:26:54.106+0000] {subprocess.py:106} INFO - [0m17:26:54  2 of 12 PASS not_null_customers_current_customer_id ............................ [[32mPASS[0m in 0.06s]
+[2026-12-10 17:26:54,108] {subprocess.py:106} INFO - [0m17:26:54  3 of 12 START test not_null_orders_amount ...................................... [RUN]
+[2026-12-10T17:26:54.108+0000] {subprocess.py:106} INFO - [0m17:26:54  3 of 12 START test not_null_orders_amount ...................................... [RUN]
+[2026-12-10 17:26:54,115] {subprocess.py:106} INFO - [0m17:26:54  1 of 12 PASS accepted_values_orders_status__new__paid__shipped__delivered__cancelled  [[32mPASS[0m in 0.07s]
+[2026-12-10T17:26:54.115+0000] {subprocess.py:106} INFO - [0m17:26:54  1 of 12 PASS accepted_values_orders_status__new__paid__shipped__delivered__cancelled  [[32mPASS[0m in 0.07s]
+[2026-12-10 17:26:54,116] {subprocess.py:106} INFO - [0m17:26:54  4 of 12 START test not_null_orders_customer_id ................................. [RUN]
+[2026-12-10T17:26:54.116+0000] {subprocess.py:106} INFO - [0m17:26:54  4 of 12 START test not_null_orders_customer_id ................................. [RUN]
+[2026-12-10 17:26:54,128] {subprocess.py:106} INFO - [0m17:26:54  3 of 12 PASS not_null_orders_amount ............................................ [[32mPASS[0m in 0.02s]
+[2026-12-10T17:26:54.128+0000] {subprocess.py:106} INFO - [0m17:26:54  3 of 12 PASS not_null_orders_amount ............................................ [[32mPASS[0m in 0.02s]
+[2026-12-10 17:26:54,129] {subprocess.py:106} INFO - [0m17:26:54  5 of 12 START test not_null_orders_order_id .................................... [RUN]
+[2026-12-10T17:26:54.129+0000] {subprocess.py:106} INFO - [0m17:26:54  5 of 12 START test not_null_orders_order_id .................................... [RUN]
+[2026-12-10 17:26:54,148] {subprocess.py:106} INFO - [0m17:26:54  4 of 12 PASS not_null_orders_customer_id ....................................... [[32mPASS[0m in 0.03s]
+[2026-12-10T17:26:54.148+0000] {subprocess.py:106} INFO - [0m17:26:54  4 of 12 PASS not_null_orders_customer_id ....................................... [[32mPASS[0m in 0.03s]
+[2026-12-10 17:26:54,148] {subprocess.py:106} INFO - [0m17:26:54  6 of 12 START test not_null_orders_source_updated_at ........................... [RUN]
+[2026-12-10T17:26:54.148+0000] {subprocess.py:106} INFO - [0m17:26:54  6 of 12 START test not_null_orders_source_updated_at ........................... [RUN]
+[2026-12-10 17:26:54,210] {subprocess.py:106} INFO - [0m17:26:54  5 of 12 PASS not_null_orders_order_id .......................................... [[32mPASS[0m in 0.08s]
+[2026-12-10T17:26:54.210+0000] {subprocess.py:106} INFO - [0m17:26:54  5 of 12 PASS not_null_orders_order_id .......................................... [[32mPASS[0m in 0.08s]
+[2026-12-10 17:26:54,211] {subprocess.py:106} INFO - [0m17:26:54  7 of 12 START test orders_amount_non_negative .................................. [RUN]
+[2026-12-10T17:26:54.211+0000] {subprocess.py:106} INFO - [0m17:26:54  7 of 12 START test orders_amount_non_negative .................................. [RUN]
+[2026-12-10 17:26:54,219] {subprocess.py:106} INFO - [0m17:26:54  6 of 12 PASS not_null_orders_source_updated_at ................................. [[32mPASS[0m in 0.07s]
+[2026-12-10T17:26:54.219+0000] {subprocess.py:106} INFO - [0m17:26:54  6 of 12 PASS not_null_orders_source_updated_at ................................. [[32mPASS[0m in 0.07s]
+[2026-12-10 17:26:54,220] {subprocess.py:106} INFO - [0m17:26:54  8 of 12 START test relationships_orders_customer_id__customer_id__source_ods_history_customers_scd2_  [RUN]
+[2026-12-10T17:26:54.220+0000] {subprocess.py:106} INFO - [0m17:26:54  8 of 12 START test relationships_orders_customer_id__customer_id__source_ods_history_customers_scd2_  [RUN]
+[2026-12-10 17:26:54,230] {subprocess.py:106} INFO - [0m17:26:54  7 of 12 PASS orders_amount_non_negative ........................................ [[32mPASS[0m in 0.02s]
+[2026-12-10T17:26:54.230+0000] {subprocess.py:106} INFO - [0m17:26:54  7 of 12 PASS orders_amount_non_negative ........................................ [[32mPASS[0m in 0.02s]
+[2026-12-10 17:26:54,231] {subprocess.py:106} INFO - [0m17:26:54  9 of 12 START test scd2_no_overlapping_intervals ............................... [RUN]
+[2026-12-10T17:26:54.231+0000] {subprocess.py:106} INFO - [0m17:26:54  9 of 12 START test scd2_no_overlapping_intervals ............................... [RUN]
+[2026-12-10 17:26:54,238] {subprocess.py:106} INFO - [0m17:26:54  8 of 12 PASS relationships_orders_customer_id__customer_id__source_ods_history_customers_scd2_  [[32mPASS[0m in 0.02s]
+[2026-12-10T17:26:54.238+0000] {subprocess.py:106} INFO - [0m17:26:54  8 of 12 PASS relationships_orders_customer_id__customer_id__source_ods_history_customers_scd2_  [[32mPASS[0m in 0.02s]
+[2026-12-10 17:26:54,239] {subprocess.py:106} INFO - [0m17:26:54  10 of 12 START test scd2_single_current_version ................................ [RUN]
+[2026-12-10T17:26:54.239+0000] {subprocess.py:106} INFO - [0m17:26:54  10 of 12 START test scd2_single_current_version ................................ [RUN]
+[2026-12-10 17:26:54,244] {subprocess.py:106} INFO - [0m17:26:54  9 of 12 PASS scd2_no_overlapping_intervals ..................................... [[32mPASS[0m in 0.01s]
+[2026-12-10T17:26:54.244+0000] {subprocess.py:106} INFO - [0m17:26:54  9 of 12 PASS scd2_no_overlapping_intervals ..................................... [[32mPASS[0m in 0.01s]
+[2026-12-10 17:26:54,248] {subprocess.py:106} INFO - [0m17:26:54  11 of 12 START test unique_customers_current_customer_id ....................... [RUN]
+[2026-12-10T17:26:54.248+0000] {subprocess.py:106} INFO - [0m17:26:54  11 of 12 START test unique_customers_current_customer_id ....................... [RUN]
+[2026-12-10 17:26:54,254] {subprocess.py:106} INFO - [0m17:26:54  10 of 12 PASS scd2_single_current_version ...................................... [[32mPASS[0m in 0.01s]
+[2026-12-10T17:26:54.254+0000] {subprocess.py:106} INFO - [0m17:26:54  10 of 12 PASS scd2_single_current_version ...................................... [[32mPASS[0m in 0.01s]
+[2026-12-10 17:26:54,254] {subprocess.py:106} INFO - [0m17:26:54  12 of 12 START test unique_orders_order_id ..................................... [RUN]
+[2026-12-10T17:26:54.254+0000] {subprocess.py:106} INFO - [0m17:26:54  12 of 12 START test unique_orders_order_id ..................................... [RUN]
+[2026-12-10 17:26:54,264] {subprocess.py:106} INFO - [0m17:26:54  11 of 12 PASS unique_customers_current_customer_id ............................. [[32mPASS[0m in 0.02s]
+[2026-12-10T17:26:54.264+0000] {subprocess.py:106} INFO - [0m17:26:54  11 of 12 PASS unique_customers_current_customer_id ............................. [[32mPASS[0m in 0.02s]
+[2026-12-10 17:26:54,272] {subprocess.py:106} INFO - [0m17:26:54  12 of 12 PASS unique_orders_order_id ........................................... [[32mPASS[0m in 0.02s]
+[2026-12-10T17:26:54.272+0000] {subprocess.py:106} INFO - [0m17:26:54  12 of 12 PASS unique_orders_order_id ........................................... [[32mPASS[0m in 0.02s]
+[2026-12-10 17:26:54,281] {subprocess.py:106} INFO - [0m17:26:54
+[2026-12-10T17:26:54.281+0000] {subprocess.py:106} INFO - [0m17:26:54
+[2026-12-10 17:26:54,281] {subprocess.py:106} INFO - [0m17:26:54  Finished running 12 data tests in 0 hours 0 minutes and 0.33 seconds (0.33s).
+[2026-12-10T17:26:54.281+0000] {subprocess.py:106} INFO - [0m17:26:54  Finished running 12 data tests in 0 hours 0 minutes and 0.33 seconds (0.33s).
+[2026-12-10 17:26:54,300] {subprocess.py:106} INFO - [0m17:26:54
+[2026-12-10T17:26:54.300+0000] {subprocess.py:106} INFO - [0m17:26:54
+[2026-12-10 17:26:54,300] {subprocess.py:106} INFO - [0m17:26:54  [32mCompleted successfully[0m
+[2026-12-10T17:26:54.300+0000] {subprocess.py:106} INFO - [0m17:26:54  [32mCompleted successfully[0m
+[2026-12-10 17:26:54,301] {subprocess.py:106} INFO - [0m17:26:54
+[2026-12-10T17:26:54.301+0000] {subprocess.py:106} INFO - [0m17:26:54
+[2026-12-10 17:26:54,302] {subprocess.py:106} INFO - [0m17:26:54  Done. PASS=12 WARN=0 ERROR=0 SKIP=0 TOTAL=12
+[2026-12-10T17:26:54.302+0000] {subprocess.py:106} INFO - [0m17:26:54  Done. PASS=12 WARN=0 ERROR=0 SKIP=0 TOTAL=12
+[2026-12-10 17:26:54,511] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-12-10T17:26:54.511+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-12-10T17:26:54.549+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:54.549+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=dbt_test, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=20261210T172652, end_date=20261210T172654
+[2026-12-10T17:26:54.556+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=dbt_test map_index=-1
+[2026-12-10T17:26:54.569+0000] {dag.py:4396} INFO - [DAG TEST] starting task_id=log_run map_index=-1
+[2026-12-10T17:26:54.570+0000] {dag.py:4399} INFO - [DAG TEST] running task <TaskInstance: hw2_orders_pipeline.log_run manual__2026-12-10T17:26:47.788942+00:00 [scheduled]>
+[2026-12-10 17:26:54,587] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='log_run' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:54.587+0000] {taskinstance.py:3158} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='hw2_orders_pipeline' AIRFLOW_CTX_TASK_ID='log_run' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T17:26:47.788942+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-12-10T17:26:47.788942+00:00'
+[2026-12-10T17:26:54.587+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T17:26:54.591+0000] {base.py:84} INFO - Retrieving connection 'dwh_postgres'
+[2026-12-10T17:26:54.606+0000] {steps.py:141} INFO - Итог запуска batch_id=2026-11-03: {'ods_orders_total': 36, 'ods_orders_distinct': 36, 'ods_orders_touched': 6, 'scd2_versions_total': 13, 'scd2_current_total': 9}, scd2={'action': 'applied', 'closed': 1, 'opened': 2}
+[2026-12-10 17:26:54,607] {python.py:240} INFO - Done. Returned value was: {'ods_orders_total': 36, 'ods_orders_distinct': 36, 'ods_orders_touched': 6, 'scd2_versions_total': 13, 'scd2_current_total': 9}
+[2026-12-10T17:26:54.607+0000] {python.py:240} INFO - Done. Returned value was: {'ods_orders_total': 36, 'ods_orders_distinct': 36, 'ods_orders_touched': 6, 'scd2_versions_total': 13, 'scd2_current_total': 9}
+[2026-12-10T17:26:54.618+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T17:26:54.619+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=hw2_orders_pipeline, task_id=log_run, run_id=manual__2026-12-10T17:26:47.788942+00:00, execution_date=20261210T172647, start_date=, end_date=20261210T172654
+[2026-12-10T17:26:54.622+0000] {dag.py:4410} INFO - [DAG TEST] end task task_id=log_run map_index=-1
+[2026-12-10T17:26:54.624+0000] {dagrun.py:854} INFO - Marking run <DagRun hw2_orders_pipeline @ 2026-12-10 17:26:47.788942+00:00: manual__2026-12-10T17:26:47.788942+00:00, state:running, queued_at: None. externally triggered: False> successful
+[2026-12-10T17:26:54.624+0000] {dagrun.py:905} INFO - DagRun Finished: dag_id=hw2_orders_pipeline, execution_date=2026-12-10 17:26:47.788942+00:00, run_id=manual__2026-12-10T17:26:47.788942+00:00, run_start_date=2026-12-10 17:26:47.788942+00:00, run_end_date=2026-12-10 17:26:54.624305+00:00, run_duration=6.835363, state=success, external_trigger=False, run_type=manual, data_interval_start=2026-12-10 17:26:47.788942+00:00, data_interval_end=2026-12-10 17:26:47.788942+00:00, dag_hash=None

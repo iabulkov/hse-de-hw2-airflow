@@ -1,0 +1,116 @@
+=== STG: строк по пакетам ===
+        tbl        |  batch_id  | rows 
+-------------------+------------+------
+ stg.customers_raw | 2026-11-01 |    8
+ stg.customers_raw | 2026-11-02 |    8
+ stg.customers_raw | 2026-11-03 |    9
+ stg.orders_raw    | 2026-11-01 |   20
+ stg.orders_raw    | 2026-11-02 |   17
+ stg.orders_raw    | 2026-11-03 |    6
+(6 rows)
+
+=== ODS: orders — число строк и уникальность ключа ===
+ rows | distinct_order_id | duplicate_keys | soft_deleted |        last_change_at         
+------+-------------------+----------------+--------------+-------------------------------
+   36 |                36 |              0 |            1 | 2026-12-10 17:26:51.213233+00
+(1 row)
+
+=== ODS: orders — из какого пакета пришла текущая версия строки ===
+  batch_id  | rows 
+------------+------
+ 2026-11-01 |   16
+ 2026-11-02 |   14
+ 2026-11-03 |    6
+(3 rows)
+
+=== ODS: customers_scd2 — версии ===
+ customer_id |  full_name   |   city    |  segment  | valid_from |  valid_to  | is_current | opened_by_batch | closed_by_batch 
+-------------+--------------+-----------+-----------+------------+------------+------------+-----------------+-----------------
+           1 | Customer 001 | Madrid    | retail    | 2026-11-01 | 9999-12-31 | t          | 2026-11-01      | 
+           2 | Customer 002 | Barcelona | wholesale | 2026-11-01 | 2026-11-03 | f          | 2026-11-01      | 2026-11-03
+           2 | Customer 002 | Alicante  | wholesale | 2026-11-03 | 9999-12-31 | t          | 2026-11-03      | 
+           3 | Customer 003 | Valencia  | retail    | 2026-11-01 | 2026-11-02 | f          | 2026-11-01      | 2026-11-02
+           3 | Customer 003 | Granada   | retail    | 2026-11-02 | 9999-12-31 | t          | 2026-11-02      | 
+           4 | Customer 004 | Sevilla   | retail    | 2026-11-01 | 9999-12-31 | t          | 2026-11-01      | 
+           5 | Customer 005 | Bilbao    | wholesale | 2026-11-01 | 2026-11-02 | f          | 2026-11-01      | 2026-11-02
+           5 | Customer 005 | Bilbao    | retail    | 2026-11-02 | 9999-12-31 | t          | 2026-11-02      | 
+           6 | Customer 006 | Malaga    | retail    | 2026-11-01 | 9999-12-31 | t          | 2026-11-01      | 
+           7 | Customer 007 | Zaragoza  | wholesale | 2026-11-01 | 2026-11-02 | f          | 2026-11-01      | 2026-11-02
+           7 | Customer 007 | Zaragoza  | wholesale | 2026-11-03 | 9999-12-31 | t          | 2026-11-03      | 
+           8 | Customer 008 | Murcia    | retail    | 2026-11-01 | 9999-12-31 | t          | 2026-11-01      | 
+           9 | Customer 009 | Vigo      | wholesale | 2026-11-02 | 9999-12-31 | t          | 2026-11-02      | 
+(13 rows)
+
+=== SCD2: больше одной актуальной версии (ожидается 0 строк) ===
+ customer_id | count 
+-------------+-------
+(0 rows)
+
+=== SCD2: пересечение интервалов (ожидается 0 строк) ===
+ customer_id | customer_sk | customer_sk 
+-------------+-------------+-------------
+(0 rows)
+
+=== META: прогресс по пакетам ===
+  batch_id  | batch_date | status  | run_count |        first_loaded_at        |        last_loaded_at         
+------------+------------+---------+-----------+-------------------------------+-------------------------------
+ 2026-11-01 | 2026-11-01 | success |         2 | 2026-12-10 17:25:57.002983+00 | 2026-12-10 17:26:19.136656+00
+ 2026-11-02 | 2026-11-02 | success |         2 | 2026-12-10 17:26:32.967564+00 | 2026-12-10 17:26:44.191744+00
+ 2026-11-03 | 2026-11-03 | success |         1 | 2026-12-10 17:26:54.603573+00 | 2026-12-10 17:26:54.603573+00
+(3 rows)
+
+=== META: журнал запусков (до/после повтора) ===
+ run_log_id |  batch_id  | finished | stg_ord | stg_cust | ods_rows | ods_keys | ods_touched | scd2_ver | scd2_cur | scd2_closed | scd2_opened | scd2_action 
+------------+------------+----------+---------+----------+----------+----------+-------------+----------+----------+-------------+-------------+-------------
+          1 | 2026-11-01 | 17:25:57 |      20 |        8 |       20 |       20 |          20 |        8 |        8 |           0 |           8 | applied
+          2 | 2026-11-01 | 17:26:19 |      20 |        8 |       20 |       20 |           0 |        8 |        8 |           0 |           0 | applied
+          3 | 2026-11-02 | 17:26:32 |      17 |        8 |       31 |       31 |          15 |       11 |        8 |           3 |           3 | applied
+          4 | 2026-11-02 | 17:26:44 |      17 |        8 |       31 |       31 |           0 |       11 |        8 |           0 |           0 | applied
+          5 | 2026-11-03 | 17:26:54 |       6 |        9 |       36 |       36 |           6 |       13 |        9 |           1 |           2 | applied
+(5 rows)
+
+=== META: проверки качества (последние 40) ===
+  batch_id  |               check_name               | violations | status |    at    
+------------+----------------------------------------+------------+--------+----------
+ 2026-11-03 | orders.customer_id.exists_in_customers |          0 | passed | 17:26:48
+ 2026-11-03 | customers.full_name.not_null           |          0 | passed | 17:26:48
+ 2026-11-03 | customers.customer_id.unique_in_batch  |          0 | passed | 17:26:48
+ 2026-11-03 | customers.customer_id.not_null_integer |          0 | passed | 17:26:48
+ 2026-11-03 | orders.is_deleted.boolean              |          0 | passed | 17:26:48
+ 2026-11-03 | orders.timestamps.format               |          0 | passed | 17:26:48
+ 2026-11-03 | orders.status.accepted_values          |          0 | passed | 17:26:48
+ 2026-11-03 | orders.amount.numeric_non_negative     |          0 | passed | 17:26:48
+ 2026-11-03 | orders.customer_id.not_null_integer    |          0 | passed | 17:26:48
+ 2026-11-03 | orders.order_id.unique_in_batch        |          0 | passed | 17:26:48
+ 2026-11-03 | orders.order_id.not_null_integer       |          0 | passed | 17:26:48
+ 2026-11-03 | customers.batch_not_empty              |          0 | passed | 17:26:48
+ 2026-11-03 | orders.batch_not_empty                 |          0 | passed | 17:26:48
+ 2026-11-02 | orders.customer_id.exists_in_customers |          0 | passed | 17:26:37
+ 2026-11-02 | customers.full_name.not_null           |          0 | passed | 17:26:37
+ 2026-11-02 | customers.customer_id.unique_in_batch  |          0 | passed | 17:26:37
+ 2026-11-02 | customers.customer_id.not_null_integer |          0 | passed | 17:26:37
+ 2026-11-02 | orders.is_deleted.boolean              |          0 | passed | 17:26:37
+ 2026-11-02 | orders.timestamps.format               |          0 | passed | 17:26:37
+ 2026-11-02 | orders.status.accepted_values          |          0 | passed | 17:26:37
+ 2026-11-02 | orders.amount.numeric_non_negative     |          0 | passed | 17:26:37
+ 2026-11-02 | orders.customer_id.not_null_integer    |          0 | passed | 17:26:37
+ 2026-11-02 | orders.order_id.unique_in_batch        |          0 | passed | 17:26:37
+ 2026-11-02 | orders.order_id.not_null_integer       |          0 | passed | 17:26:37
+ 2026-11-02 | customers.batch_not_empty              |          0 | passed | 17:26:37
+ 2026-11-02 | orders.batch_not_empty                 |          0 | passed | 17:26:37
+ 2026-11-02 | orders.customer_id.exists_in_customers |          0 | passed | 17:26:26
+ 2026-11-02 | customers.full_name.not_null           |          0 | passed | 17:26:26
+ 2026-11-02 | customers.customer_id.unique_in_batch  |          0 | passed | 17:26:26
+ 2026-11-02 | customers.customer_id.not_null_integer |          0 | passed | 17:26:26
+ 2026-11-02 | orders.is_deleted.boolean              |          0 | passed | 17:26:26
+ 2026-11-02 | orders.timestamps.format               |          0 | passed | 17:26:26
+ 2026-11-02 | orders.status.accepted_values          |          0 | passed | 17:26:26
+ 2026-11-02 | orders.amount.numeric_non_negative     |          0 | passed | 17:26:26
+ 2026-11-02 | orders.customer_id.not_null_integer    |          0 | passed | 17:26:26
+ 2026-11-02 | orders.order_id.unique_in_batch        |          0 | passed | 17:26:26
+ 2026-11-02 | orders.order_id.not_null_integer       |          0 | passed | 17:26:26
+ 2026-11-02 | customers.batch_not_empty              |          0 | passed | 17:26:26
+ 2026-11-02 | orders.batch_not_empty                 |          0 | passed | 17:26:26
+ 2026-11-01 | orders.customer_id.exists_in_customers |          0 | passed | 17:26:06
+(40 rows)
+
